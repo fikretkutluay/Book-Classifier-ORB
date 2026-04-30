@@ -11,3 +11,7 @@ Bu proje, **OpenCV** ve **ORB (Oriented FAST and Rotated BRIEF)** algoritmasın�
 1. Gerekli kütüphaneleri yükleyin:
    ```bash
    pip install opencv-python numpy
+2. Tanıtmak istediğiniz kitap görsellerini imagesQuery klasörüne ekleyin.
+3. Uygulamayı çalıştırın:
+   ```bash
+   python ImageClassifier.py
